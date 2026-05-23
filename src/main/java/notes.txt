@@ -1,0 +1,19 @@
+Servlets -> accepts request, process it and send back response.
+Servlets can not be simple run on JVM. We need servlets container or web container to run them eg Tomcat
+We will be creating .war or .jar and giving them to tomcat.
+Create an instance of tomcat, start it and await it. Then we need to servlet mapping.
+
+SpringMVC -> to build web applications.It is built on the top of Web Servlet API.It follows MVC design pattern.
+It implements all the features of spring core like IOC, DI,etc.
+
+Client -> Server
+          (Dispatcher Servlet)FrontController(accepts req and transfer to controller) -> controller
+                                     View Resolver <- (name of view and data) <-Takes help of service,dao or other layers and returns data and name of view.
+                            Response  <- Decides view and injects data into view and send back to client.
+
+Spring MVC Application creation steps:-
+Configure Dispatcher Servlet in web.xml
+Create Spring Configuration file.(for declaration of beans)
+Configure View Resolver.(InternalResourceViewResolver) inside above file
+Create controller.
+Create a View to show page.
